@@ -13,7 +13,7 @@ import {
 
 const MOBILE_LINKS = [
   { label: "Home", href: "#top" },
-  { label: "New Arrivals", href: "#lookbook" },
+  { label: "New Arrivals", href: "#collection" },
   { label: "Clothing", href: "#collection" },
   { label: "Brands", href: "#about" },
   { label: "Services", href: "#about" },
@@ -90,7 +90,7 @@ export function HeroSection() {
                   </a>
                 </li>
                 <li>
-                  <a href="#lookbook" className="velora-nav-link">
+                  <a href="#collection" className="velora-nav-link">
                     New Arrivals
                   </a>
                 </li>
